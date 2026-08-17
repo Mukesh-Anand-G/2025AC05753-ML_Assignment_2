@@ -14,7 +14,7 @@ This project uses the **Breast Cancer Wisconsin (Diagnostic)** dataset from the 
 
 | Item | Link |
 | --- | --- |
-| GitHub Repository | [https://github.com/2025AC05753/2025AC05753-ML_Assignment_2](https://github.com/2025AC05753/2025AC05753-ML_Assignment_2) |
+| GitHub Repository | [[https://github.com/2025AC05753/2025AC05753-ML_Assignment_2](https://github.com/Mukesh-Anand-G/2025AC05753-ML_Assignment_2)] |
 | Live Streamlit App | [https://2025ac05753-ml-assignment-2-solution-2025ac05753.streamlit.app](https://2025ac05753-ml-assignment-2-solution-2025ac05753.streamlit.app) |
 
 ## d. Models Used
