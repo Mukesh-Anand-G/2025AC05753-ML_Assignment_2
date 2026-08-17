@@ -53,11 +53,14 @@ Scaling is used for Logistic Regression and kNN because distance-based and coeff
 ## Repository Structure
 
 ```
-2025AC05753/
+2025AC05753-ML_Assignment_2/
 ├── app.py
-├── requirements.txt
-├── README.md
 ├── metrics.json
+├── README.md
+├── requirements.txt
+├── solution_report.md
+├── asset/
+│   └── Screenshot 2026-08-17 230839.png
 ├── data/
 │   └── test_data.csv
 └── model/
